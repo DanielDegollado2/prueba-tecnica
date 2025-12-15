@@ -5,21 +5,18 @@ interface PostsState {
   value: postType[];
 }
 
-const initialState: PostsState = {
-  value: [],
-};
+const initialState: postType[] = [];
 
 export const postsSlice = createSlice({
-  name: 'posts',
-  initialState: [] as postType[],
+  name: "posts",
+  initialState,
   reducers: {
-    addPosts: (state, action: PayloadAction<postType[]>) => {
+    addPosts: (_state, action: PayloadAction<postType[]>) => {
       return action.payload;
-    }
+    },
   },
-})
+});
 
-// Action creators are generated for each case reducer function
 export const { addPosts } = postsSlice.actions
 
 export default postsSlice.reducer

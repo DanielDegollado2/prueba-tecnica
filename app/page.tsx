@@ -1,5 +1,5 @@
 'use client';
-import { Toast } from 'primereact/toast';
+
 import Button from "@/components/button";
 import { Card } from "@/components/card";
 import CreatePost from "@/components/create";
